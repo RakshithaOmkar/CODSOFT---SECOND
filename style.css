@@ -1,0 +1,49 @@
+body{
+font-family: Arial;
+margin:0;
+padding:0;
+text-align:center;
+}
+
+header{
+background:#333;
+color:white;
+padding:30px;
+}
+
+section{
+padding:40px;
+}
+
+.about img{
+border-radius:50%;
+}
+
+.skills ul{
+list-style:none;
+padding:0;
+}
+
+.skills li{
+display:inline-block;
+background:#eee;
+padding:10px;
+margin:10px;
+}
+
+.projects{
+display:flex;
+justify-content:center;
+gap:40px;
+}
+
+.project{
+border:1px solid #ccc;
+padding:20px;
+}
+
+footer{
+background:#333;
+color:white;
+padding:15px;
+}
